@@ -18,14 +18,6 @@ Markov Chain Trading Bot
 Algorithmic trading system that models price movements as a Markov chain. It classifies market states, estimates transition probabilities from historical data and uses them to inform trading decisions. Technologies: Python, [libraries, e.g. NumPy, pandas]
 
 Games
-GraviTag
-
-Multiplayer tag game for Roblox in which players walk on walls and ceilings. It uses a custom surface-gravity physics system, server-authoritative matchmaking and tag detection, session-locked data persistence, and a progression and cosmetics economy. About 12,800 lines of Luau.
-
-Slimezilla
-
-Roblox game in which players grow a slime by absorbing objects across eleven worlds while evading AI Guardians. Features include server-side absorption validation, a pathfinding state-machine AI, rebirth progression and all-time leaderboards. About 26,000 lines of Luau.
-
 BlockBound
 
 Cooperative 2.5D platformer for Roblox with precision movement (wall jumps, coyote time, jump buffering), a custom 2.5D renderer, shared co-op level sessions and data-driven level design. About 14,500 lines of Luau.
@@ -33,6 +25,14 @@ Cooperative 2.5D platformer for Roblox with precision movement (wall jumps, coyo
 BlockBound Level Builder
 
 Grid-based level editor with undo/redo and box and brush tools. Players publish their levels directly into BlockBound through DataStores.
+
+GraviTag
+
+Multiplayer tag game for Roblox in which players walk on walls and ceilings. It uses a custom surface-gravity physics system, server-authoritative matchmaking and tag detection, session-locked data persistence, and a progression and cosmetics economy. About 12,800 lines of Luau.
+
+Slimezilla
+
+Roblox game in which players grow a slime by absorbing objects across eleven worlds while evading AI Guardians. Features include server-side absorption validation, a pathfinding state-machine AI, rebirth progression and all-time leaderboards. About 26,000 lines of Luau.
 
 Rhythm Builder · Play
 
