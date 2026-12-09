@@ -2,7 +2,7 @@ Felix Cornejo
 
 Mathematics student at Cornell University (College of Arts & Sciences). I build LLM-powered applications, multiplayer games and quantitative tools, with an interest in applied mathematics and machine learning.
 
-Contact: fc424@cornell.edu · [LinkedIn]([https://www.linkedin.com/in/felixcornejo/])
+Contact: fc424@cornell.edu · [LinkedIn](https://www.linkedin.com/in/felixcornejo/)
 
 Applications
 Speakable
